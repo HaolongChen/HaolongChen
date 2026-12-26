@@ -2,45 +2,51 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=50&lines=Backend+Systems+%26+AI+Infrastructure;AI+Agent+Evaluation+Tooling;TypeScript+%2B+GraphQL+%2B+Kubernetes)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=50&lines=Backend+Engineering+%26+Distributed+Systems;AI+Infrastructure+%26+Evaluation+Platforms;TypeScript+%C2%B7+PostgreSQL+%C2%B7+Kubernetes)](https://git.io/typing-svg)
 
 </div>
 
-Computer Science co-op student at the University of Waterloo focused on backend systems, AI infrastructure, and building practical software.
+University of Waterloo Computer Science co-op student seeking Summer 2027 Software Engineering opportunities, focused on backend systems and AI infrastructure.
+
+[LinkedIn](https://www.linkedin.com/in/haolong-c-8b448b2b5/) · [Email](mailto:chl123.chenhaolong@gmail.com)
 
 ## Experience
 
-Previously a Backend Intern at Functor Z Technologies (July 2025 – July 2026), where I worked on backend systems and AI-agent evaluation infrastructure. My work included TypeScript, Apollo GraphQL, PostgreSQL, Redis, and Kubernetes-based isolated evaluation workflows.
+**Backend Developer Intern — Functor Z Technologies**
+*July 2025 – July 2026*
+
+- Built backend components for AI-agent evaluation workflows using TypeScript and Apollo GraphQL.
+- Designed PostgreSQL persistence with Prisma, including composite uniqueness constraints and upsert-based data management.
+- Implemented event-driven Copilot orchestration across WebSocket sessions, asynchronous tool execution, and human-in-the-loop interactions.
+- Worked on Kubernetes-based isolated evaluation infrastructure and CRDT-related services.
 
 ## Selected Projects
 
 ### AI Agent Evaluation System
-A TypeScript platform for evaluating AI agents, using LangGraph, Apollo GraphQL, PostgreSQL/Prisma, human-in-the-loop evaluation, and a Kubernetes job runner.
+An end-to-end evaluation platform for AI agents, featuring LangGraph-based workflows, human-in-the-loop review, structured rubric management, PostgreSQL persistence, and Kubernetes Job-based execution.
 [Repository](https://github.com/HaolongChen/AI-Agent-Evaluation-System)
 
 ### MindForge Server
-An AdventureX 2025 hackathon project for personal knowledge management, built with Node.js, Express, MongoDB, Redis, server-sent events, and multi-agent/RAG workflows. This project has not been actively maintained since July 2025.
+A multi-agent AI backend for personal knowledge management (AdventureX 2025), featuring 9 specialized agents, a 7-category RAG memory system, Redis-backed caching, and SSE-based streaming.
 [Repository](https://github.com/HaolongChen/MindForgeServer)
 
-### multi-platform-bot
-A TypeScript WeChat and iMessage bot with tests. See the repository for current platform and setup details; avoid implying broader platform support than documented.
-[Repository](https://github.com/HaolongChen/multi-platform-bot)
-
-### Twitter-Mass-Blocker
-A JavaScript tool for mass-blocking accounts. The repository reports support for 9,000+ accounts.
-[Repository](https://github.com/HaolongChen/Twitter-Mass-Blocker)
 
 ## Technical Skills
 
-TypeScript, JavaScript, Node.js, Express, NestJS, Apollo GraphQL, PostgreSQL, Prisma, Redis, Docker, Kubernetes/Knative (CRDT services at Functor Z), LangGraph, LangChain, Playwright, Jest, Git, and CI/CD.
+- **Languages:** TypeScript, JavaScript, Python, C++, C
+- **Backend:** Node.js, Express, NestJS, Apollo GraphQL
+- **Data & Infrastructure:** PostgreSQL, Prisma, Redis, Docker, Kubernetes, Knative
+- **AI Infrastructure:** LangGraph, LangChain
+- **Testing & Tooling:** Jest, Playwright, Git, CI/CD
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,nodejs,graphql,postgres,redis,docker,kubernetes,githubactions&theme=dark" alt="Tech stack"/>
 </div>
 
-## Systems self-study
+## Systems Coursework & Self-Study
 
-MIT 6.S081 (Operating Systems) and CMU 15-445 (Database Systems). Coursework/self-study; not represented as credentials or public project links.
+- **Operating Systems:** [MIT 6.S081](https://pdos.csail.mit.edu/6.S081/2024/) — Operating System Engineering
+- **Database Systems:** [CMU 15-445](https://15445.courses.cs.cmu.edu/fall2024/) — Introduction to Database Systems
 
 ## Coding stats
 
