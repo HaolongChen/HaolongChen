@@ -40,8 +40,6 @@ MIT 6.S081 (Operating Systems) and CMU 15-445 (Database Systems). Coursework/sel
 
 ## Coding stats
 
-<div align="center">
-
 <!--START_SECTION:waka-->
 
 ```typescript
@@ -65,10 +63,6 @@ TeX               30 hrs 13 mins         ⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 
 <sub>Auto-updated with all-time statistics via [waka-readme](https://github.com/athul/waka-readme)</sub>
 
-<br/><br/>
-
-<a href="https://github.com/HaolongChen">
-  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=HaolongChen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github&custom_title=GitHub+Statistics" alt="GitHub Stats"/>
-</a>
-
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HaolongChen&theme=tokyonight" alt="GitHub Profile Summary" width="100%"/>
 </div>
