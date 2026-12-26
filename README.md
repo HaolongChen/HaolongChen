@@ -1,28 +1,33 @@
 # Haolong Chen
 
-Computer Science student at the University of Waterloo (Co-op). I build backend systems and AI-powered tools, with interests in distributed systems, infrastructure, and developer tooling.
+Computer Science co-op student at the University of Waterloo focused on backend systems, AI infrastructure, and building practical software.
 
-Previously a Backend Intern at Functor Z and Lead AI Engineer at an AI startup.
+## Experience
 
-## What I work with
+Previously a Backend Intern at Functor Z Technologies (July 2025 – July 2026), where I worked on backend systems and AI-agent evaluation infrastructure. My work included TypeScript, Apollo GraphQL, PostgreSQL, Redis, and Kubernetes-based isolated evaluation workflows.
 
-- Systems, networking, and storage: C++23 and Rust
-- Backend and APIs: TypeScript, distributed systems, GraphQL, Apollo
-- Infrastructure: Kubernetes
-- AI: LangChain, LangGraph, retrieval-augmented generation (RAG)
+## Selected Projects
 
-## Selected projects
+### AI Agent Evaluation System
+A TypeScript platform for evaluating AI agents, using LangGraph, Apollo GraphQL, PostgreSQL/Prisma, human-in-the-loop evaluation, and a Kubernetes job runner.
+[Repository](https://github.com/HaolongChen/AI-Agent-Evaluation-System)
 
-- [AI Agent Evaluation Platform](https://github.com/HaolongChen/AI-Agent-Evaluation-System) — End-to-end agent evaluation system with a LangGraph workflow engine, Apollo GraphQL API, and PostgreSQL/Prisma persistence. Supports human-in-the-loop and automated evaluation, rubric-based scoring, discrepancy tracking, analytics, and optional Kubernetes job runners.
-- [MindForge](https://github.com/MindForge-AdventureX2025/MindForgeServer) — AdventureX 2025 project. See the repository for architecture and project details.
-- [DeepResearchAgent](https://github.com/HaolongChen/DeepResearchAgent) — an AI research-agent project.
-- [TrendRadar](https://github.com/HaolongChen/TrendRadar) — a trend-monitoring project.
+### MindForge Server
+An AdventureX 2025 hackathon project for personal knowledge management, built with Node.js, Express, MongoDB, Redis, server-sent events, and multi-agent/RAG workflows. This project has not been actively maintained since July 2025.
+[Repository](https://github.com/HaolongChen/MindForgeServer)
 
-## Background
+### multi-platform-bot
+A TypeScript WeChat and iMessage bot with tests. See the repository for current platform and setup details; avoid implying broader platform support than documented.
+[Repository](https://github.com/HaolongChen/multi-platform-bot)
 
-Competitive programming and math contests: CCC Senior Distinction, Euclid, and CSMC.
+### Twitter-Mass-Blocker
+A JavaScript tool for mass-blocking accounts. The repository reports support for 9,000+ accounts.
+[Repository](https://github.com/HaolongChen/Twitter-Mass-Blocker)
 
-## Connect
+## Technical Skills
 
-- [LinkedIn](https://linkedin.com/in/haolong-c-8b448b2b5/)
-- [Email](mailto:chl123.chenhaolong@gmail.com)
+TypeScript, JavaScript, Node.js, Express, NestJS, Apollo GraphQL, PostgreSQL, Prisma, Redis, Docker, Kubernetes/Knative (CRDT services at Functor Z), LangGraph, LangChain, Playwright, Jest, Git, and CI/CD.
+
+## Systems self-study
+
+MIT 6.S081 (Operating Systems) and CMU 15-445 (Database Systems). Coursework/self-study; not represented as credentials or public project links.
