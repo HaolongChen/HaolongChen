@@ -2,7 +2,7 @@
 
 Computer Science student at the University of Waterloo, heading into 1B. I build backend systems and AI-powered tools, with interests in distributed systems, infrastructure, and developer tooling.
 
-Previously a Backend Intern at Functor Z and Lead AI Engineer at WeFun.ai.
+Previously a Backend Intern at Functor Z and Lead AI Engineer at an AI startup.
 
 ## What I work with
 
