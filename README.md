@@ -1,5 +1,11 @@
 # Haolong Chen
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=800&height=50&lines=Backend+Systems+%26+AI+Infrastructure;AI+Agent+Evaluation+Tooling;TypeScript+%2B+GraphQL+%2B+Kubernetes)](https://git.io/typing-svg)
+
+</div>
+
 Computer Science co-op student at the University of Waterloo focused on backend systems, AI infrastructure, and building practical software.
 
 ## Experience
@@ -31,3 +37,38 @@ TypeScript, JavaScript, Node.js, Express, NestJS, Apollo GraphQL, PostgreSQL, Pr
 ## Systems self-study
 
 MIT 6.S081 (Operating Systems) and CMU 15-445 (Database Systems). Coursework/self-study; not represented as credentials or public project links.
+
+## Coding stats
+
+<div align="center">
+
+<!--START_SECTION:waka-->
+
+```typescript
+From: 21 October 2024 - To: 25 December 2026
+
+Total Time: 1,401 hrs 4 mins
+
+TypeScript        630 hrs 26 mins       ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   44.59 %
+JavaScript        167 hrs 1 min         ⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   11.81 %
+C++               87 hrs 55 mins        ⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   06.22 %
+C                 76 hrs 57 mins        ⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   05.44 %
+Java              65 hrs 6 mins         ⣿⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.60 %
+Racket            59 hrs 7 mins         ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   04.18 %
+Markdown          56 hrs 7 mins         ⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   03.97 %
+JSON              48 hrs 40 mins        ⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   03.44 %
+Lean4             38 hrs 19 mins        ⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.71 %
+TeX               30 hrs 13 mins         ⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.14 %
+```
+
+<!--END_SECTION:waka-->
+
+<sub>Auto-updated with all-time statistics via [waka-readme](https://github.com/athul/waka-readme)</sub>
+
+<br/><br/>
+
+<a href="https://github.com/HaolongChen">
+  <img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=HaolongChen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1F6FEB&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github&custom_title=GitHub+Statistics" alt="GitHub Stats"/>
+</a>
+
+</div>
