@@ -34,6 +34,10 @@ A JavaScript tool for mass-blocking accounts. The repository reports support for
 
 TypeScript, JavaScript, Node.js, Express, NestJS, Apollo GraphQL, PostgreSQL, Prisma, Redis, Docker, Kubernetes/Knative (CRDT services at Functor Z), LangGraph, LangChain, Playwright, Jest, Git, and CI/CD.
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,graphql,postgres,redis,docker,kubernetes,githubactions&theme=dark" alt="Tech stack"/>
+</div>
+
 ## Systems self-study
 
 MIT 6.S081 (Operating Systems) and CMU 15-445 (Database Systems). Coursework/self-study; not represented as credentials or public project links.
@@ -66,3 +70,13 @@ TeX               30 hrs 13 mins         ⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HaolongChen&theme=tokyonight" alt="GitHub Profile Summary" width="100%"/>
 </div>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/HaolongChen/HaolongChen/main/metrics.svg" alt="Contribution calendar"/>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaolongChen/HaolongChen/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HaolongChen/HaolongChen/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/HaolongChen/HaolongChen/output/github-snake.svg"/>
+</picture>
