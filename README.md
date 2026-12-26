@@ -8,7 +8,7 @@
 
 University of Waterloo Computer Science co-op student seeking Summer 2027 Software Engineering internship opportunities, focused on backend systems and AI infrastructure.
 
-[LinkedIn](https://www.linkedin.com/in/haolong-c-8b448b2b5/) · [Email](mailto:chl123.chenhaolong@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/haolong-c-8b448b2b5/) · [Email](mailto:chl123.chenhaolong@gmail.com) · [Resume](https://drive.google.com/file/d/16RE-D32LNHatcfUk0E_8Vhv8wwKSAZBq/view?usp=drivesdk)
 
 ## Experience
 
