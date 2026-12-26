@@ -72,9 +72,8 @@ TeX               30 hrs 13 mins         ⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/HaolongChen/HaolongChen/main/metrics.svg" alt="Contribution calendar"/>
+  <img src="https://raw.githubusercontent.com/HaolongChen/HaolongChen/main/metrics.svg" alt="Contribution calendar" width="100%"/>
 </div>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaolongChen/HaolongChen/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HaolongChen/HaolongChen/output/github-snake.svg"/>
