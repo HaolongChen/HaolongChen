@@ -6,7 +6,7 @@
 
 </div>
 
-University of Waterloo Computer Science co-op student seeking Summer 2027 Software Engineering opportunities, focused on backend systems and AI infrastructure.
+University of Waterloo Computer Science co-op student seeking Summer 2027 Software Engineering internship opportunities, focused on backend systems and AI infrastructure.
 
 [LinkedIn](https://www.linkedin.com/in/haolong-c-8b448b2b5/) · [Email](mailto:chl123.chenhaolong@gmail.com)
 
@@ -18,7 +18,7 @@ University of Waterloo Computer Science co-op student seeking Summer 2027 Softwa
 - Built backend components for AI-agent evaluation workflows using TypeScript and Apollo GraphQL.
 - Designed PostgreSQL persistence with Prisma, including composite uniqueness constraints and upsert-based data management.
 - Implemented event-driven Copilot orchestration across WebSocket sessions, asynchronous tool execution, and human-in-the-loop interactions.
-- Worked on Kubernetes-based isolated evaluation infrastructure and CRDT-related services.
+- Contributed to Kubernetes/Knative-based isolated evaluation execution and CRDT service autoscaling.
 
 ## Selected Projects
 
@@ -48,7 +48,7 @@ A multi-agent AI backend for personal knowledge management (AdventureX 2025), fe
 - **Operating Systems:** [MIT 6.S081](https://pdos.csail.mit.edu/6.S081/2024/) — Operating System Engineering
 - **Database Systems:** [CMU 15-445](https://15445.courses.cs.cmu.edu/fall2024/) — Introduction to Database Systems
 
-## Coding stats
+## Coding Activity
 
 <!--START_SECTION:waka-->
 
