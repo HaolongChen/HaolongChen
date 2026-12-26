@@ -30,6 +30,10 @@ An end-to-end evaluation platform for AI agents, featuring LangGraph-based workf
 A multi-agent AI backend for personal knowledge management (AdventureX 2025), featuring 9 specialized agents, a 7-category RAG memory system, Redis-backed caching, and SSE-based streaming.
 [Repository](https://github.com/HaolongChen/MindForgeServer)
 
+### multi-platform-bot
+A NestJS + TypeScript backend for chat bots across messaging platforms behind one event-driven core: WeChat implemented end-to-end over WeChatFerry (NNG sockets, protobuf), iMessage via BlueBubbles scaffolded, Zod-validated config, Vitest unit + e2e tests.
+[Repository](https://github.com/HaolongChen/multi-platform-bot)
+
 
 ## Technical Skills
 
