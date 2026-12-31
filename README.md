@@ -57,7 +57,7 @@ A NestJS + TypeScript backend for chat bots across messaging platforms behind on
 <!--START_SECTION:waka-->
 
 ```typescript
-From: 21 October 2024 - To: 29 December 2026
+From: 21 October 2024 - To: 30 December 2026
 
 Total Time: 1,407 hrs 5 mins
 
