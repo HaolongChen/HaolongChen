@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Haolong%20Chen&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20AI%20Infrastructure%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Haolong Chen"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Haolong%20Chen&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Backend%20and%20AI%20Infrastructure%20Engineer&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Haolong Chen"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=42&lines=Backend+Engineering+%26+Distributed+Systems;AI+Infrastructure+%26+Evaluation+Platforms;TypeScript+%C2%B7+PostgreSQL+%C2%B7+Kubernetes)](https://git.io/typing-svg)
 
